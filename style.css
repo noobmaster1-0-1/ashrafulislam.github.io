@@ -88,3 +88,20 @@ body{font-size:16px;line-height:1.75;background:var(--bg);color:var(--text)}
  .extra-items h3{font-size:17px}.extra-items p{font-size:13px}
  .footer-top p{font-size:32px}.socials{font-size:12px}
 }
+
+/* Personal engineering profile panel */
+.hero-visual{height:520px;display:flex;align-items:center;justify-content:center;padding:28px}
+.profile-panel{width:min(430px,100%);padding:30px 32px 25px;background:#1a2020;border:1px solid rgba(224,215,198,.22);box-shadow:16px 18px 0 rgba(212,154,103,.07);position:relative}
+.profile-panel:before{content:"";position:absolute;top:-7px;left:22px;width:52px;height:2px;background:var(--cyan)}
+.profile-panel-top,.profile-panel-bottom{display:flex;justify-content:space-between;gap:15px;font:10px var(--mono);letter-spacing:.12em;color:#b8b0a4}
+.profile-initials{font-size:clamp(110px,14vw,165px);line-height:1;letter-spacing:-.1em;font-weight:800;color:#e9e1d4;margin:28px 0 8px}
+.profile-initials span{color:var(--cyan)}
+.profile-caption{font:11px/1.8 var(--mono);letter-spacing:.12em;color:#b6a38f}
+.profile-rule{height:1px;background:var(--line);margin:25px 0 8px}
+.profile-focus{display:grid;grid-template-columns:38px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.profile-focus>span{font:11px var(--mono);color:var(--cyan);padding-top:2px}
+.profile-focus b{display:block;font:11px var(--mono);letter-spacing:.08em;color:#e5ded2}
+.profile-focus small{display:block;font-size:12px;color:#a9a399;margin-top:3px}
+.profile-panel-bottom{margin-top:20px;font-size:9px;color:#9c958a}
+@media(max-width:900px){.hero-visual{height:auto;min-height:430px;padding:20px}.profile-panel{max-width:450px}}
+@media(max-width:640px){.hero-visual{min-height:0;padding:18px 0 30px}.profile-panel{padding:24px 22px 20px}.profile-initials{font-size:118px}.profile-focus small{font-size:11px}.profile-panel-top,.profile-panel-bottom{font-size:8px}}
